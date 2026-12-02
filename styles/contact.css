@@ -1,6 +1,6 @@
 
 
-#contact-methods {
+/*#contact-methods {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -9,4 +9,49 @@
 
 #contact-methods > section {
     margin: 2em;
+}*/
+
+textarea {
+    resize: vertical;
+}
+
+#form-container {
+    border: 2px red solid;
+    margin: 10px;
+    padding: 30px;
+}
+
+form input {
+    padding: 5px;
+    width: 100%;
+}
+form input[type=submit] {
+    background-color: #830000;
+    color: white;
+
+    padding: 10px 0 10px 0;
+
+    cursor: pointer;
+}
+
+form textarea {
+    width: 100%;
+}
+form select {
+    padding: 3px;
+}
+form label {
+    font-size: 1.1rem;
+    padding: 10px 10px 10px 0;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 10px;
+}
+.row .col-30 {
+    width: 20%;
+}
+.row .col-70 {
+    width: 80%;
 }
